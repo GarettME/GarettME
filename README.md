@@ -12,6 +12,10 @@ I love cybersecurity. I enjoy solving tough problems with hands-on projects. Fro
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
 
+## 🔑 IAM Projects
+
+<!-- Add IAM project links here, e.g. - **[Project Name](https://github.com/GarettME/repo-name)** -->
+
 <hr/>
 
 ## 🤳 Connect With Me
