@@ -14,7 +14,7 @@ I love cybersecurity. I enjoy solving tough problems with hands-on projects. Fro
 
 ## 🔑 IAM Projects
 
-<!-- Add IAM project links here, e.g. - **[Project Name](https://github.com/GarettME/repo-name)** -->
+- **[RBAC with Least Privilege for Help Desk (Microsoft Entra ID)](https://github.com/GarettME/RBAC-with-Least-Privilege-for-Help-desk)**
 
 <hr/>
 
